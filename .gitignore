@@ -1,0 +1,15 @@
+node_modules/
+vendor/
+.env*
+*.sqlite
+*.log
+runtime/
+playwright-report/
+test-results/
+~$*
+Playwright/site/storage/**
+!Playwright/site/storage/framework/
+!Playwright/site/storage/framework/.gitkeep
+!Playwright/site/storage/logs/
+!Playwright/site/storage/logs/.gitkeep
+Playwright/site/bootstrap/cache/*.php
